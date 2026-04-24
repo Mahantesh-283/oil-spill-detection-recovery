@@ -12,8 +12,8 @@ A Deep Learning-based decision support system that detects oil spills using **Se
 
 ## 📊 Performance Metrics
 Based on our boosted training (Hybrid Dice-BCE Loss):
-- **Mean IoU (Accuracy):** 0.6315
-- **Recall (Sensitivity):** 0.8119
+- **Mean IoU (Accuracy):** 0.7442
+- **Recall (Sensitivity):** 0.9119
 - **Pixel Accuracy:** 92.89%
 
 ## 🛠️ Technology Stack
